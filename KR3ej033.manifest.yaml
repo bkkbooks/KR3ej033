@@ -1,0 +1,698 @@
+canonical_identifier: bkk:krp/KR3ej033/v1
+canonical_location: https://kanripo.org/bkk/KR3ej033/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大醫馬氏小兒脈珍科
+  identifiers:
+    krp: KR3ej033
+  tags:
+    kr-categories: KR3ej
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej033.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ej033_001.yaml, hash: 'sha256:8b93e6ef76efe848575f2b2eb062a0aa2952e24343284f581263a081fd673bf9'}
+  - {seq: 3, filename: KR3ej033_003.yaml, hash: 'sha256:b96cbf8b8f1194e117272016a98ddff10136b356e7c9baf140e49a7719883c60'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ej033_001.markers.yaml, hash: 'sha256:4176de313f1c5b0d6f3dddc48543ef93910e6207f4604ec47c9581c3cfcf6dde'}
+  - {seq: 3, role: markers, filename: assets/KR3ej033_003.markers.yaml, hash: 'sha256:388631097a40ff480c2f02e53178284c29d115a5acd559c31a837be6317d4409'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 13259
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 257
+  label: 一初生壽夭論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d3
+    span:
+    - body
+    - 257
+    - 671
+  label: 二初生調攝論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d4
+    span:
+    - body
+    - 671
+    - 743
+  label: 三面部形色應五臟圖
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d5
+    span:
+    - body
+    - 743
+    - 1026
+  label: 四驚風痰食各論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2.d5d2
+    span:
+    - body
+    - 750
+    - 819
+  label: 驚
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2.d5d3
+    span:
+    - body
+    - 819
+    - 920
+  label: 風
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2.d5d4
+    span:
+    - body
+    - 920
+    - 1008
+  label: 痰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2.d5d5
+    span:
+    - body
+    - 1008
+    - 1026
+  label: 食
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d6
+    span:
+    - body
+    - 1026
+    - 1193
+  label: 五心臟面色辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d7
+    span:
+    - body
+    - 1193
+    - 1410
+  label: 六肝臟面色辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d8
+    span:
+    - body
+    - 1410
+    - 1623
+  label: 七脾臟面色辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d9
+    span:
+    - body
+    - 1623
+    - 1814
+  label: 八肺臟面色辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d10
+    span:
+    - body
+    - 1814
+    - 1959
+  label: 九腎臟面色辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d11
+    span:
+    - body
+    - 1959
+    - 2144
+  label: 十察小兒病形神色歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d12
+    span:
+    - body
+    - 2144
+    - 2285
+  label: 十一小兒形症歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d13
+    span:
+    - body
+    - 2285
+    - 2402
+  label: 十二小兒外症不治歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d14
+    span:
+    - body
+    - 2402
+    - 2521
+  label: 十三五臟主病法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d15
+    span:
+    - body
+    - 2521
+    - 2908
+  label: 十四診脈明證歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d16
+    span:
+    - body
+    - 2908
+    - 2975
+  label: 十五看指紋脈法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d17
+    span:
+    - body
+    - 2975
+    - 3002
+  label: 十六虎口脈紋歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d18
+    span:
+    - body
+    - 3002
+    - 3235
+  label: 十七辨虎口脈紋歌訣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d19
+    span:
+    - body
+    - 3235
+    - 3270
+  label: 十八辨冷熱證歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d20
+    span:
+    - body
+    - 3270
+    - 3303
+  label: 十九辨百日內不治症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d21
+    span:
+    - body
+    - 3303
+    - 4068
+  label: 二十對症用藥法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d22
+    span:
+    - body
+    - 4068
+    - 4192
+  label: 二十一初生調理法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d23
+    span:
+    - body
+    - 4192
+    - 4300
+  label: 二十二初生回氣法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d24
+    span:
+    - body
+    - 4300
+    - 4346
+  label: 二十三初生刺泡法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d25
+    span:
+    - body
+    - 4346
+    - 4438
+  label: 二十四初生通便法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d26
+    span:
+    - body
+    - 4438
+    - 4461
+  label: 二十五治初生遍身無皮法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d27
+    span:
+    - body
+    - 4461
+    - 4496
+  label: 二十六治生下遍身如魚泡如水晶碎則成水流
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d28
+    span:
+    - body
+    - 4496
+    - 4540
+  label: 二十七小兒七日腎縮乃初生寒氣感受所致
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d29
+    span:
+    - body
+    - 4540
+    - 4872
+  label: 二十八胎寒論治附臟寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d30
+    span:
+    - body
+    - 4872
+    - 5084
+  label: 二十九胎熱論治附胎黃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d31
+    span:
+    - body
+    - 5084
+    - 5396
+  label: 三十夜啼論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d32
+    span:
+    - body
+    - 5396
+    - 5806
+  label: 三十一臍風撮口症論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d33
+    span:
+    - body
+    - 5806
+    - 6078
+  label: 三十二變蒸論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d34
+    span:
+    - body
+    - 6078
+    - 6510
+  label: 三十三急驚論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d35
+    span:
+    - body
+    - 6510
+    - 6839
+  label: 三十四慢驚論治附慢脾風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d36
+    span:
+    - body
+    - 6839
+    - 6945
+  label: 三十五驚風可治症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d37
+    span:
+    - body
+    - 6945
+    - 7005
+  label: 三十六驚風不治症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d38
+    span:
+    - body
+    - 7005
+    - 7629
+  label: 三十七癇症論治附發狂怔忡
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d39
+    span:
+    - body
+    - 7629
+    - 7806
+  label: 三十八諸驚癇症辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d40
+    span:
+    - body
+    - 7806
+    - 8562
+  label: 三十九咳嗽論治附齁䶎馬脾風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d41
+    span:
+    - body
+    - 8562
+    - 8906
+  label: 四十諸吐論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d42
+    span:
+    - body
+    - 8906
+    - 9461
+  label: 四十一諸瀉論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d43
+    span:
+    - body
+    - 9461
+    - 9799
+  label: 四十二吐瀉論治附乾霍亂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d44
+    span:
+    - body
+    - 9799
+    - 10096
+  label: 四十三黃疸論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d45
+    span:
+    - body
+    - 10096
+    - 10399
+  label: 四十四腫脹論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d46
+    span:
+    - body
+    - 10399
+    - 11153
+  label: 四十五下痢論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d47
+    span:
+    - body
+    - 11153
+    - 11355
+  label: 四十六脫肛論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d48
+    span:
+    - body
+    - 11355
+    - 11779
+  label: 四十七積塊論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej033_jc_001-d2d49
+    span:
+    - body
+    - 11779
+    - 13259
+  label: 四十八疳證論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 5599
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d2
+    span:
+    - body
+    - 2
+    - 533
+  label: 一諸熱論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d3
+    span:
+    - body
+    - 533
+    - 727
+  label: 二諸汗論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d4
+    span:
+    - body
+    - 727
+    - 917
+  label: 三諸血論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d5
+    span:
+    - body
+    - 917
+    - 1721
+  label: 四傷寒論治附夾驚夾食
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d6
+    span:
+    - body
+    - 1721
+    - 2243
+  label: 五瘧疾論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d7
+    span:
+    - body
+    - 2243
+    - 2757
+  label: 六淋秘論治附遺尿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d8
+    span:
+    - body
+    - 2757
+    - 3319
+  label: 七疝頹論治附吊腎
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d9
+    span:
+    - body
+    - 3319
+    - 3589
+  label: 八丹毒論治附驚丹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d10
+    span:
+    - body
+    - 3589
+    - 4219
+  label: 九喉舌論治附鵝口重舌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d11
+    span:
+    - body
+    - 4219
+    - 4624
+  label: 十眼目論治附通睛
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d12
+    span:
+    - body
+    - 4624
+    - 5261
+  label: 十一五軟論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d13
+    span:
+    - body
+    - 5261
+    - 5452
+  label: 十二龜胸論治附龜背
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej033_jc_003-d3d14
+    span:
+    - body
+    - 5452
+    - 5599
+  label: 十三瘰癧論治
+  type: section
+  level: 2
+hash: sha256:2185d3b0480ebff8587f8e16ddb982e958f89eb9ba4192b1bb62193971d0f27c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -19,7 +19,7 @@ assets:
   - {seq: 1, filename: KR3ej033_001.yaml, hash: 'sha256:0f61a9f191fd3075a74a0816e2976693cf7f979c4424ba5650dc872f67d2b40b'}
   - {seq: 3, filename: KR3ej033_003.yaml, hash: 'sha256:28a6dfebc8941da7c0232e8b73aa91c0bfdaec0a15b71e627035bb92d19466f9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ej033_001.markers.yaml, hash: 'sha256:9c0796e0b94b0e8052d5a861da20df0c1aff5dcc90868580e05fdef424363748'}
+  - {seq: 1, role: markers, filename: assets/KR3ej033_001.markers.yaml, hash: 'sha256:19e3106d2db7c00c8e523110cb3d3c8f3bdc8e39bfac62462300cc435cf5c7b6'}
   - {seq: 3, role: markers, filename: assets/KR3ej033_003.markers.yaml, hash: 'sha256:13880093687e9ac649e8fbbe9860d8527620c204ebce3b3bd484bdef42f8a5bd'}
 table_of_contents:
 - ref:
@@ -692,7 +692,7 @@ table_of_contents:
   label: 十三瘰癧論治
   type: section
   level: 2
-hash: sha256:262fbcf0d05f9b508f1606393660e3acf7db7c113b60cafee3a056bfbda3a2d1
+hash: sha256:6c71e6ed518d4595d41a3a5c3d314f0876ac98ff1474f6e7fc2fcb2964e74664
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

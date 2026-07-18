@@ -19,7 +19,7 @@ assets:
   - {seq: 1, filename: KR3ej033_001-jc.yaml, hash: 'sha256:c59b1dcfb7ccd2fc48f098ce78dfafb81f33c72cb02d01e676e539dc4e95597f'}
   - {seq: 3, filename: KR3ej033_003-jc.yaml, hash: 'sha256:583d5477306f1d95f69844b84e51ff2e83aa52d4b1e3c3a9bf22b9c926272191'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ej033_001-jc.markers.yaml, hash: 'sha256:1b37e172640b9fbc12dc9b5cd4d15840a50af2505254450ce83be17266140980'}
+  - {seq: 1, role: markers, filename: assets/KR3ej033_001-jc.markers.yaml, hash: 'sha256:104b8976589f965b6572c263ee7ed80c4e28c613763a30234c12b02a48119bc2'}
   - {seq: 3, role: markers, filename: assets/KR3ej033_003-jc.markers.yaml, hash: 'sha256:8cec1408a5a655e2bfe6e5a5bec499a9f0bf7b2eaab00fdfb0ed2ecc247791e8'}
 table_of_contents:
 - ref:
@@ -692,4 +692,4 @@ table_of_contents:
   label: 十三瘰癧論治
   type: section
   level: 2
-hash: sha256:d89a04644a066291b3c699710dff2c4941e48882d453041c34469b1c0a428392
+hash: sha256:e9e2fa57ee9907fc330eb5fbf3675dce51f64dd0133e6d0aff9d848d2173e28e
